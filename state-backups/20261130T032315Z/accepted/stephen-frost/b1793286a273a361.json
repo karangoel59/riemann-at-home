@@ -1,0 +1,25 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "b1793286a273a361",
+  "machine": {
+    "os": "Linux 7.0.0-44-generic",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+    "cores": 16
+  },
+  "started": "2026-11-27T06:22:10Z",
+  "recorded": "2026-11-30T03:21:22Z",
+  "busy_seconds": 248352,
+  "modules_compiled": 174336,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cv2/TQBTHIzFkYMjM1D+CBcFwE6wVfwDqn8GA1AOGLkjwB4DqgYGBAST+AFPEnhEhpB4VopZYDATJdc++w46dxr/u/GwnIRXfj9TYceLz3Xvv3o+7qFqDS4JIX7jxYxUXzrMvZ0jyExTXfnJw3eytn7QDAADAgG/wyDtfPdL9XJU9tLvi/gWlzs5fI0ooyHvjXIwitESlBqLySJg1nnD9nRihtPFxdi3ZuuvnTXvpEC+iKItWo4BZUdOZXALqLWUZ9TJPg8m1Mr3edJXZbokbr5bs5otBe5JqwSQkVRJFvIF6TqTKD/SOSrQXEht26vYr/aH25rSZk9PaRKPlT6N2B+XV7nat5kAbhJhSnULtaWfWKUWhq1lE1VGKYVl0t46HNck7q37EkAnS7nWMZrq8WxS8UX5xf1U+2h5KjzRTzDdYB0uE/zHVv58FzsxvzVv2DC5sllx/yZfzJWKE2U+zJmEo+1hXt2n8isz/BFH7qzco1WE2dIdRYx2vR5e97c9bayZ57dQUwukhKRpqBdxqeKEg+bMu6ymLEfOgX5pkN6H3rV95Mz7dCnOQ621eVaerqHoOx5q+Ek3wyp+uubAhCAUVK5i/smo6sHdOKtxUYWJZ+/CT4LlY37lZwhV6dqSVNDTk8ZInSGclU5u0w6Ak0pgiZb9frGCdGwz6jex5Ib9x82FF573STaU2EF2HVBw2Ts6H+x82030igaz2mq0n0e3nTMOqIj19KfEGdz6OFqnzr23JjgZNg5kG4N/AIQIAAAAAAADASouM3cP5keXvr5Zqj/pyiHtx9tZSLQudLoqka13RxNefK4t4Kv0wW2XIV+rT7cDkdHc/u3exdvDoaXacFvokDQ/10so/TDr4jNFK+3ddlgRm5vUFPx1KWJCXWu6mTKlqYJPa/o0sVoKoBQEAYKP4MWQAwEYz0rMt6Uicb19/04t9bDH/YYgTZ1me47oNCbL4z9R1/1i/Dn8cfOi28eYb5BQsM91sL5aPRs0/AOCP2eTO7VdPktPxaMnDNaqB/Zby090bD8TNk/GLQN3jzrYpQ9rqnopIeEXw7bh5+WeSbcNvyG65oQYAAAAAAADUC5qAWrUcQ1gAAAAAAAAAAMC6wL9UBI2M/gJikBBui1UAAA==",
+  "olean_digest": "1eeb0c7956e378cf0d4ab6b2b6249bc747e6149b7a175259a5a21ed8f2c7423f",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "display_name": "Stephen Frost"
+}

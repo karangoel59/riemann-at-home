@@ -1,0 +1,130 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "254972b5d4e4bd47",
+  "machine": {
+    "os": "Linux 6.12.86+deb12-amd64",
+    "arch": "x86_64",
+    "cpu": "AMD EPYC 9115 16-Core Processor",
+    "cores": 32
+  },
+  "started": "2026-11-27T00:35:47Z",
+  "recorded": "2026-11-29T11:38:21Z",
+  "busy_seconds": 62606,
+  "modules_compiled": 175187,
+  "bitmap_b64": "H4sIAAAAAAACA+3BMQ0AAAACoNP+ibWHA1oAAAAAAAAAAAAAAAAAAAAAAAAAAIB3GZLmPp+LVQAA",
+  "olean_digest": "4f78fe7fc804ee81a2a9a131b531b2d03eb485ccd6bd7000c64a0e46aff4d358",
+  "whole_proof": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "final": false,
+  "crashes": [
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.SiegelWeilFinCore",
+      "code": 134,
+      "at": "2026-11-29T07:06:00Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.CharpolyDeRhamHomologyEndomorphismEqMapLadic",
+      "code": 1,
+      "at": "2026-11-29T07:06:00Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SphericalCoordinates.AlgebraEquivSetup.PIntConj",
+      "code": 1,
+      "at": "2026-11-29T07:06:00Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ScalarCommutation.TyFact",
+      "code": 1,
+      "at": "2026-11-29T07:06:00Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClassifiedOfSmall",
+      "code": 134,
+      "at": "2026-11-29T07:06:00Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.CrystallineTowers.LocTowerHolds",
+      "code": 1,
+      "at": "2026-11-29T07:06:00Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.StalkNormalOfSmooth",
+      "code": 1,
+      "at": "2026-11-29T07:06:00Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.SiegelWeilFinCore",
+      "code": 134,
+      "at": "2026-11-29T07:08:26Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.CharpolyDeRhamHomologyEndomorphismEqMapLadic",
+      "code": 1,
+      "at": "2026-11-29T07:08:26Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SphericalCoordinates.AlgebraEquivSetup.PIntConj",
+      "code": 1,
+      "at": "2026-11-29T07:08:26Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ScalarCommutation.TyFact",
+      "code": 1,
+      "at": "2026-11-29T07:08:26Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClassifiedOfSmall",
+      "code": 134,
+      "at": "2026-11-29T07:08:26Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.CrystallineTowers.LocTowerHolds",
+      "code": 1,
+      "at": "2026-11-29T07:08:26Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.StalkNormalOfSmooth",
+      "code": 1,
+      "at": "2026-11-29T07:08:26Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.CharpolyDeRhamHomologyEndomorphismEqMapLadic",
+      "code": 1,
+      "at": "2026-11-29T07:10:54Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.SphericalCoordinates.AlgebraEquivSetup.PIntConj",
+      "code": 1,
+      "at": "2026-11-29T07:10:54Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClassifiedOfSmall",
+      "code": 134,
+      "at": "2026-11-29T07:10:54Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ScalarCommutation.TyFact",
+      "code": 1,
+      "at": "2026-11-29T07:10:54Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.CrystallineTowers.LocTowerHolds",
+      "code": 1,
+      "at": "2026-11-29T07:10:54Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.StalkNormalOfSmooth",
+      "code": 1,
+      "at": "2026-11-29T07:10:54Z"
+    }
+  ]
+}
